@@ -1,0 +1,8 @@
+{
+  "name": "instagram-account-switcher",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "test": "node --test test/switcher.test.js" },
+  "devDependencies": { "puppeteer-core": "^26.3.0" }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Switch Instagram account</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <ul id="accounts" aria-label="Instagram accounts"></ul>
+      <p id="hint" hidden></p>
+      <button id="add" type="button">
+        <span class="plus" aria-hidden="true"></span>
+        <span>Add account</span>
+      </button>
+      <p id="status" role="status"></p>
+    </main>
+    <template id="row">
+      <li>
+        <button class="account" type="button">
+          <span class="ring"><span class="photo"></span></span>
+          <span class="who"><span class="username"></span><span class="detail"></span></span>
+          <span class="key" aria-hidden="true"></span>
+        </button>
+        <button class="forget" type="button"></button>
+      </li>
+    </template>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
